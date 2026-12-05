@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "scope": "aggregated",
+  "window": {
+    "start": "2026-11-27T19:00:00Z",
+    "end": "2026-11-27T20:00:00Z",
+    "duration_secs": 3600
+  },
+  "contributors": 1,
+  "usage_by_plan_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "model": "Gemini 4 Neon",
+      "effort": "high",
+      "events": 60,
+      "input_tokens": 190706,
+      "cache_read_tokens": 17446789,
+      "cache_write_tokens": 0,
+      "output_tokens": 75102,
+      "reference_cost_usd": 4.771993800000001
+    }
+  ],
+  "tps_by_model_effort": [
+    {
+      "model": "Gemini 4 Neon",
+      "effort": "high",
+      "sample_count": 38,
+      "output_tokens": 74577,
+      "elapsed_ms": 983088,
+      "histogram": [
+        6,
+        5,
+        5,
+        5,
+        3,
+        7,
+        6,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "quota_by_plan_bucket_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-5h",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "high",
+      "slices": 17,
+      "delta_quota_fraction": 0.04702709999999988,
+      "input_tokens": 170902,
+      "cache_read_tokens": 14757091,
+      "cache_write_tokens": 0,
+      "output_tokens": 76414,
+      "reference_cost_usd": 4.2101902,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        9,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-weekly",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "high",
+      "slices": 15,
+      "delta_quota_fraction": 0.038552639999999916,
+      "input_tokens": 156042,
+      "cache_read_tokens": 13645591,
+      "cache_write_tokens": 0,
+      "output_tokens": 58259,
+      "reference_cost_usd": 3.7403102000000006,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        3,
+        6,
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
