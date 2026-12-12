@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "scope": "aggregated",
+  "window": {
+    "start": "2026-11-30T03:00:00Z",
+    "end": "2026-11-30T04:00:00Z",
+    "duration_secs": 3600
+  },
+  "contributors": 1,
+  "usage_by_plan_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "model": "Gemini 4 Hydrogen",
+      "effort": "xhigh",
+      "events": 3,
+      "input_tokens": 51031,
+      "cache_read_tokens": 46315,
+      "cache_write_tokens": 0,
+      "output_tokens": 711,
+      "reference_cost_usd": 0.11985699999999999
+    }
+  ],
+  "tps_by_model_effort": [
+    {
+      "model": "Gemini 4 Hydrogen",
+      "effort": "xhigh",
+      "sample_count": 2,
+      "output_tokens": 711,
+      "elapsed_ms": 14438,
+      "histogram": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "quota_by_plan_bucket_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-5h",
+      "attributed_model": "Gemini 4 Hydrogen",
+      "attributed_effort": "xhigh",
+      "slices": 1,
+      "delta_quota_fraction": 0.005133699999999908,
+      "input_tokens": 51031,
+      "cache_read_tokens": 46315,
+      "cache_write_tokens": 0,
+      "output_tokens": 711,
+      "reference_cost_usd": 0.11985699999999999,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

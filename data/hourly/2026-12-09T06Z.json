@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "scope": "aggregated",
+  "window": {
+    "start": "2026-12-09T06:00:00Z",
+    "end": "2026-12-09T07:00:00Z",
+    "duration_secs": 3600
+  },
+  "contributors": 1,
+  "usage_by_plan_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "model": "Gemini 4 Neon",
+      "effort": "xhigh",
+      "events": 75,
+      "input_tokens": 410563,
+      "cache_read_tokens": 14916985,
+      "cache_write_tokens": 0,
+      "output_tokens": 135365,
+      "reference_cost_usd": 5.428903000000001
+    }
+  ],
+  "tps_by_model_effort": [
+    {
+      "model": "Gemini 4 Neon",
+      "effort": "xhigh",
+      "sample_count": 72,
+      "output_tokens": 134911,
+      "elapsed_ms": 1381560,
+      "histogram": [
+        3,
+        11,
+        12,
+        4,
+        7,
+        8,
+        14,
+        12,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "quota_by_plan_bucket_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-5h",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "xhigh",
+      "slices": 22,
+      "delta_quota_fraction": 0.01372255,
+      "input_tokens": 397362,
+      "cache_read_tokens": 13237609,
+      "cache_write_tokens": 0,
+      "output_tokens": 132062,
+      "reference_cost_usd": 5.0269898,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        10,
+        10,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-weekly",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "xhigh",
+      "slices": 22,
+      "delta_quota_fraction": 0.0034306000000000614,
+      "input_tokens": 397362,
+      "cache_read_tokens": 13237609,
+      "cache_write_tokens": 0,
+      "output_tokens": 132062,
+      "reference_cost_usd": 5.0269898,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        10,
+        10,
+        1
+      ]
+    }
+  ]
+}

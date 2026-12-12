@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "scope": "aggregated",
+  "window": {
+    "start": "2026-12-08T18:00:00Z",
+    "end": "2026-12-08T19:00:00Z",
+    "duration_secs": 3600
+  },
+  "contributors": 1,
+  "usage_by_plan_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "model": "Gemini 4 Neon",
+      "effort": "xhigh",
+      "events": 28,
+      "input_tokens": 186001,
+      "cache_read_tokens": 1707903,
+      "cache_write_tokens": 0,
+      "output_tokens": 30881,
+      "reference_cost_usd": 1.0841545999999997
+    }
+  ],
+  "tps_by_model_effort": [
+    {
+      "model": "Gemini 4 Neon",
+      "effort": "xhigh",
+      "sample_count": 27,
+      "output_tokens": 30782,
+      "elapsed_ms": 482928,
+      "histogram": [
+        3,
+        8,
+        4,
+        2,
+        4,
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "quota_by_plan_bucket_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-5h",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "xhigh",
+      "slices": 7,
+      "delta_quota_fraction": 0.012732450000000006,
+      "input_tokens": 172130,
+      "cache_read_tokens": 1401781,
+      "cache_write_tokens": 0,
+      "output_tokens": 27649,
+      "reference_cost_usd": 0.9564041999999999,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-weekly",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "xhigh",
+      "slices": 8,
+      "delta_quota_fraction": 0.01133472000000002,
+      "input_tokens": 175910,
+      "cache_read_tokens": 1433347,
+      "cache_write_tokens": 0,
+      "output_tokens": 29491,
+      "reference_cost_usd": 0.9923814,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "plan_tier": "unknown",
+      "bucket": "gemini-5h",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "xhigh",
+      "slices": 1,
+      "delta_quota_fraction": 0.00128645000000005,
+      "input_tokens": 9173,
+      "cache_read_tokens": 107594,
+      "cache_write_tokens": 0,
+      "output_tokens": 1465,
+      "reference_cost_usd": 0.057444800000000004,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plan_tier": "unknown",
+      "bucket": "gemini-weekly",
+      "attributed_model": "Gemini 4 Neon",
+      "attributed_effort": "xhigh",
+      "slices": 1,
+      "delta_quota_fraction": 0.0003216400000000119,
+      "input_tokens": 9173,
+      "cache_read_tokens": 107594,
+      "cache_write_tokens": 0,
+      "output_tokens": 1465,
+      "reference_cost_usd": 0.057444800000000004,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
