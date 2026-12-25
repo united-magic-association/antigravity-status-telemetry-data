@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "scope": "aggregated",
+  "window": {
+    "start": "2026-12-24T06:00:00Z",
+    "end": "2026-12-24T07:00:00Z",
+    "duration_secs": 3600
+  },
+  "contributors": 1,
+  "usage_by_plan_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "model": "Gemini Neon",
+      "effort": "xhigh",
+      "events": 15,
+      "input_tokens": 46187,
+      "cache_read_tokens": 1311332,
+      "cache_write_tokens": 0,
+      "output_tokens": 14155,
+      "reference_cost_usd": 0.5245004
+    }
+  ],
+  "tps_by_model_effort": [
+    {
+      "model": "Gemini Neon",
+      "effort": "xhigh",
+      "sample_count": 12,
+      "output_tokens": 11461,
+      "elapsed_ms": 189179,
+      "histogram": [
+        0,
+        3,
+        4,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "quota_by_plan_bucket_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-5h",
+      "attributed_model": "Gemini Neon",
+      "attributed_effort": "xhigh",
+      "slices": 4,
+      "delta_quota_fraction": 0.01503270000000001,
+      "input_tokens": 41802,
+      "cache_read_tokens": 1197520,
+      "cache_write_tokens": 0,
+      "output_tokens": 13747,
+      "reference_cost_usd": 0.48807199999999995,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-weekly",
+      "attributed_model": "Gemini Neon",
+      "attributed_effort": "xhigh",
+      "slices": 3,
+      "delta_quota_fraction": 0.006214370000000136,
+      "input_tokens": 27552,
+      "cache_read_tokens": 739625,
+      "cache_write_tokens": 0,
+      "output_tokens": 7698,
+      "reference_cost_usd": 0.29540500000000003,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

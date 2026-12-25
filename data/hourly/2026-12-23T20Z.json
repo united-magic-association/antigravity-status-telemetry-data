@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "scope": "aggregated",
+  "window": {
+    "start": "2026-12-23T20:00:00Z",
+    "end": "2026-12-23T21:00:00Z",
+    "duration_secs": 3600
+  },
+  "contributors": 1,
+  "usage_by_plan_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "model": "Gemini Neon",
+      "effort": "xhigh",
+      "events": 14,
+      "input_tokens": 1094711,
+      "cache_read_tokens": 4062354,
+      "cache_write_tokens": 0,
+      "output_tokens": 19499,
+      "reference_cost_usd": 3.2358807999999994
+    }
+  ],
+  "tps_by_model_effort": [
+    {
+      "model": "Gemini Neon",
+      "effort": "xhigh",
+      "sample_count": 12,
+      "output_tokens": 19385,
+      "elapsed_ms": 352978,
+      "histogram": [
+        3,
+        4,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "quota_by_plan_bucket_model": [
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-5h",
+      "attributed_model": "Gemini Neon",
+      "attributed_effort": "xhigh",
+      "slices": 3,
+      "delta_quota_fraction": 0.015583919999999973,
+      "input_tokens": 1083416,
+      "cache_read_tokens": 2858874,
+      "cache_write_tokens": 0,
+      "output_tokens": 21208,
+      "reference_cost_usd": 2.9931027999999995,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plan_tier": "Google AI Ultra",
+      "bucket": "gemini-weekly",
+      "attributed_model": "Gemini Neon",
+      "attributed_effort": "xhigh",
+      "slices": 4,
+      "delta_quota_fraction": 0.004377309999999968,
+      "input_tokens": 1085786,
+      "cache_read_tokens": 3227807,
+      "cache_write_tokens": 0,
+      "output_tokens": 21587,
+      "reference_cost_usd": 3.0761773999999997,
+      "cost_per_pct_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
